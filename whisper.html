@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whisper — Tip-Off Anonim · UNDRESSED</title>
+<meta name="description" content="Whisper adalah saluran bocoran informasi anonim Undressed: kirimkan informasi awal atau dokumen tanpa nama, tanpa pelacakan identitas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UNDRESSED">
+<meta property="og:title" content="Whisper — Tip-Off Anonim · UNDRESSED">
+<meta property="og:description" content="Whisper adalah saluran bocoran informasi anonim Undressed: kirimkan informasi awal atau dokumen tanpa nama, tanpa pelacakan identitas.">
+<meta property="og:url" content="https://undressed.my.id/whisper">
+<meta property="og:image" content="https://undressed.my.id/assets/og-undressed.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Whisper — Tip-Off Anonim · UNDRESSED">
+<meta name="twitter:description" content="Whisper adalah saluran bocoran informasi anonim Undressed: kirimkan informasi awal atau dokumen tanpa nama, tanpa pelacakan identitas.">
+<meta name="twitter:image" content="https://undressed.my.id/assets/og-undressed.jpg">
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="wrap">
+    <span>Edisi Daring · Jakarta</span>
+    <span class="hide-s">Majalah Gaya Hidup Elite &amp; Psikologi Kekuasaan</span>
+    <span class="gold">undressed.my.id</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="index.html">UNDRESSED<span class="dot">.</span></a>
+    <p class="tagline">Menelanjangi Pencitraan — <em>membaca yang tak terucap di balik panggung kekuasaan</em></p>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Navigasi utama">
+  <div class="wrap">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu navigasi">☰ Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="rubrik/the-tells.html">The Tells</a></li>
+      <li><a href="rubrik/pillow-talk.html">Pillow Talk</a></li>
+      <li><a href="rubrik/power-play.html">Power Play</a></li>
+      <li><a href="rubrik/afterhours.html">Afterhours</a></li>
+      <li><a href="rubrik/unfiltered.html">Unfiltered</a></li>
+      <li><a href="rubrik/dossier.html">Dossier</a></li>
+    </ul>
+    <a class="btn-whisper" href="whisper.html" aria-current="page">Whisper</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="whisper-hero">
+    <span class="kicker burgundy">Saluran Tip-Off · Rahasia &amp; Anonim</span>
+    <h1>Whisper<span class="accent">.</span></h1>
+    <p>Anda tahu sesuatu yang tidak diketahui publik — sebuah dokumen, sebuah percakapan, sebuah keputusan yang diambil di ruangan yang salah. Saluran ini dibuat untuk itu. Bisikkan kepada redaksi, tanpa nama Anda ikut serta.</p>
+  </section>
+
+  <section class="guarantees" aria-label="Jaminan anonimitas">
+    <div class="g">
+      <h3>Tanpa Nama</h3>
+      <p>Formulir ini tidak meminta nama, alamat email, atau nomor telepon. Tidak ada kolom identitas yang wajib Anda isi — karena memang tidak ada.</p>
+    </div>
+    <div class="g">
+      <h3>Tanpa Pelacakan</h3>
+      <p>Kiriman disimpan tanpa catatan identitas pengirim. Kami merancang saluran ini agar yang tersimpan hanyalah informasinya — bukan siapa yang membawanya.</p>
+    </div>
+    <div class="g">
+      <h3>Hanya untuk Redaksi</h3>
+      <p>Setiap kiriman dibaca langsung oleh redaksi Undressed dan diverifikasi secara independen sebelum ditindaklanjuti. Tidak ada pihak ketiga yang mengaksesnya.</p>
+    </div>
+  </section>
+
+  <form class="wform" id="whisper-form" action="#" method="post" novalidate>
+    <div class="field">
+      <label for="w-kategori">Kategori Informasi</label>
+      <select id="w-kategori" name="kategori" required>
+        <option value="" selected disabled>— Pilih rubrik yang paling dekat —</option>
+        <option value="the-tells">The Tells — bahasa tubuh &amp; momen publik</option>
+        <option value="pillow-talk">Pillow Talk — sisi personal &amp; lingkaran dalam</option>
+        <option value="power-play">Power Play — manuver &amp; simbol status</option>
+        <option value="afterhours">Afterhours — hiburan malam &amp; destinasi rahasia</option>
+        <option value="unfiltered">Unfiltered — usul narasumber wawancara</option>
+        <option value="dossier">Dossier — dokumen &amp; data investigasi</option>
+        <option value="lainnya">Lainnya</option>
+      </select>
+      <p class="hint">Kategori membantu redaksi mengarahkan kiriman Anda ke desk yang tepat.</p>
+    </div>
+
+    <div class="field">
+      <label for="w-isi">Isi Informasi</label>
+      <textarea id="w-isi" name="isi" placeholder="Tuliskan informasi Anda di sini: apa yang terjadi, siapa saja yang terlibat, kapan, dan di mana. Semakin konkret, semakin mudah redaksi memverifikasinya." required></textarea>
+      <p class="hint">Jangan cantumkan nama atau identitas Anda sendiri di kolom ini bila Anda ingin tetap sepenuhnya anonim.</p>
+    </div>
+
+    <div class="field">
+      <label for="w-bukti">Unggah Data / Bukti <span class="opt">(opsional — boleh dikosongkan)</span></label>
+      <input type="file" id="w-bukti" name="bukti" accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.txt,.csv,.mp3,.m4a,.wav,.mp4,.mov,.zip">
+      <p class="hint">Satu berkas, maksimal 10 MB: foto, tangkapan layar, PDF, dokumen, rekaman suara, atau video. Berkas tersimpan di brankas redaksi dan tidak dapat diakses publik — sama amannya dengan bisikan Anda. Satu hal yang perlu Anda tahu: foto dan dokumen dapat menyimpan metadata (misalnya lokasi GPS pada foto asli). Bila itu berisiko bagi Anda, kirimkan tangkapan layar atau salinan yang sudah dibersihkan metadatanya.</p>
+    </div>
+
+    <div class="field">
+      <label for="w-kontak">Kontak Balik <span class="opt">(opsional — boleh dikosongkan)</span></label>
+      <input type="text" id="w-kontak" name="kontak" placeholder="Boleh dikosongkan. Isi hanya jika Anda bersedia dihubungi redaksi." autocomplete="off">
+      <p class="hint">Sepenuhnya sukarela. Tanpa kontak balik pun, kiriman Anda tetap dibaca dan diverifikasi dengan cara yang sama.</p>
+    </div>
+
+    <button type="submit" class="submit">Kirim Bisikan</button>
+    <p class="form-notice" role="status">Mengirim bisikan Anda…</p>
+  </form>
+
+  <p class="sample-note" style="max-width:680px;margin-left:auto;margin-right:auto">Saluran Whisper aktif dan tersambung langsung ke brankas redaksi. Setiap bisikan tersimpan tanpa identitas pengirim — kami tidak mencatat alamat IP, nama, atau akun Anda.</p>
+</main>
+
+<footer class="site" style="margin-top:70px">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="fbrand">UNDRESSED<span class="dot">.</span></p>
+        <p><strong>Tentang Undressed</strong> — majalah daring tentang gaya hidup elite, psikologi kekuasaan, dan investigasi di balik layar.</p>
+      </div>
+      <div>
+        <h5>Rubrik</h5>
+        <ul>
+          <li><a href="rubrik/the-tells.html">The Tells</a></li>
+          <li><a href="rubrik/pillow-talk.html">Pillow Talk</a></li>
+          <li><a href="rubrik/power-play.html">Power Play</a></li>
+          <li><a href="rubrik/afterhours.html">Afterhours</a></li>
+          <li><a href="rubrik/unfiltered.html">Unfiltered</a></li>
+          <li><a href="rubrik/dossier.html">Dossier</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Redaksi</h5>
+        <ul>
+          <li><a href="whisper.html">Whisper — Tip-Off Anonim</a></li>
+          <li><a href="index.html">Beranda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>© 2026 Undressed · undressed.my.id · Powered by UNDRESSED</span>
+      <span>Whisper — yang Anda bisikkan, kami jaga.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
