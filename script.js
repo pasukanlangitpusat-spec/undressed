@@ -237,10 +237,46 @@
     });
   }
 
+  /* Token CSRF newsletter: token acak per sesi dibuat saat halaman dimuat,
+     disimpan di sessionStorage, dan wajib cocok saat formulir dikirim;
+     token dirotasi sesudah setiap pengiriman. Situs statis tidak punya
+     server untuk menerbitkan token, jadi ini pengaman sisi klien terhadap
+     pengiriman formulir lintas situs yang tidak membawa token sesi ini. */
+  function buatTokenCsrf() {
+    var bytes = new Uint8Array(32);
+    if (window.crypto && window.crypto.getRandomValues) {
+      window.crypto.getRandomValues(bytes);
+    } else {
+      for (var i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+    }
+    return Array.prototype.map.call(bytes, function (b) {
+      return ("0" + b.toString(16)).slice(-2);
+    }).join("");
+  }
+  function pasangTokenCsrf(form) {
+    var token = buatTokenCsrf();
+    try { sessionStorage.setItem("undressed_csrf", token); } catch (err) {}
+    var field = form.querySelector('[name="_csrf"]');
+    if (field) field.value = token;
+    return token;
+  }
+  function tokenCsrfValid(form) {
+    var field = form.querySelector('[name="_csrf"]');
+    var tersimpan = null;
+    try { tersimpan = sessionStorage.getItem("undressed_csrf"); } catch (err) {}
+    return !!(field && tersimpan && field.value && field.value === tersimpan);
+  }
+
   var newsletterForm = document.querySelector(".js-newsletter");
   if (newsletterForm) {
+    pasangTokenCsrf(newsletterForm);
     newsletterForm.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (!tokenCsrfValid(newsletterForm)) {
+        pasangTokenCsrf(newsletterForm);
+        showNotice(newsletterForm, "Sesi formulir kedaluwarsa. Silakan kirim ulang sekali lagi.");
+        return;
+      }
       var email = newsletterForm.querySelector('[name="email"]').value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         showNotice(newsletterForm, "Mohon masukkan alamat email yang valid.");
@@ -261,6 +297,7 @@
         showNotice(newsletterForm, "Maaf, pendaftaran belum berhasil. Silakan coba lagi sebentar lagi.");
       }).finally(function () {
         btn.disabled = false;
+        pasangTokenCsrf(newsletterForm);
       });
     });
   }

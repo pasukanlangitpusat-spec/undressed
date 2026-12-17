@@ -1,0 +1,4 @@
+Contact: mailto:redaksi@undressed.my.id
+Expires: 2027-12-18T00:00:00.000Z
+Preferred-Languages: id, en
+Canonical: https://undressed.my.id/.well-known/security.txt
