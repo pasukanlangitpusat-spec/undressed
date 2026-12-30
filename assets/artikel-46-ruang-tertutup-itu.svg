@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Ilustrasi ruang tertutup: pintu rapat dengan cahaya emas dari celahnya, siluet rakyat menunggu di luar">
+  <rect width="1600" height="900" fill="#141210"/>
+  <rect x="560" y="120" width="480" height="640" fill="#1e1a17" stroke="#3a332c" stroke-width="6"/>
+  <rect x="610" y="170" width="380" height="540" fill="#241f1b" stroke="#4a4036" stroke-width="4"/>
+  <line x1="800" y1="170" x2="800" y2="710" stroke="#0d0b0a" stroke-width="10"/>
+  <circle cx="770" cy="460" r="10" fill="#c9a45c"/>
+  <circle cx="830" cy="460" r="10" fill="#c9a45c"/>
+  <polygon points="610,710 990,710 1060,770 540,770" fill="#c9a45c" opacity="0.55"/>
+  <rect x="610" y="706" width="380" height="6" fill="#e8c87a"/>
+  <g fill="#0a0908">
+    <circle cx="300" cy="560" r="26"/><rect x="272" y="586" width="56" height="110" rx="20"/>
+    <circle cx="400" cy="575" r="24"/><rect x="374" y="599" width="52" height="100" rx="18"/>
+    <circle cx="1200" cy="565" r="25"/><rect x="1174" y="590" width="52" height="106" rx="18"/>
+    <circle cx="1300" cy="560" r="26"/><rect x="1272" y="586" width="56" height="110" rx="20"/>
+  </g>
+  <rect x="0" y="696" width="1600" height="8" fill="#2a251f"/>
+  <circle cx="800" cy="86" r="12" fill="#a4133c"/>
+  <text x="800" y="845" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#c9a45c" letter-spacing="6">RUANG TERTUTUP ITU</text>
+</svg>
