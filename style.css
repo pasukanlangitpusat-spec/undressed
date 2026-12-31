@@ -374,3 +374,19 @@ footer.site .fineprint{
 .editor-note{border:1px solid #3a3a3a;border-left:4px solid var(--burgundy,#800020);background:#141414;padding:16px 20px;margin:26px 0;font-size:.95rem;line-height:1.65;color:var(--paper-dim,#cfc9bb)}
 .editor-note b{color:var(--paper,#F5F2EB)}
 .article-body blockquote.pull{font-family:var(--serif);font-style:italic;font-size:1.45rem;line-height:1.5;color:var(--paper,#F5F2EB);border-left:3px solid var(--gold,#C5A059);margin:34px 0;padding:6px 0 6px 22px}
+
+/* ---------- Mobile header fix: brand/nav stacking ---------- */
+@media (min-width:681px) and (max-width:920px){
+.nav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav-links{flex:0 0 auto}
+}
+@media (max-width:680px){
+.topstrip .wrap{flex-wrap:wrap;justify-content:center;gap:2px 18px;text-align:center;line-height:1.7}
+.masthead{padding:24px 12px 6px}
+.masthead .brand{font-size:clamp(1.85rem,10.5vw,2.6rem);letter-spacing:.08em;max-width:100%}
+.masthead .tagline{font-size:.66rem;letter-spacing:.18em;line-height:1.7;padding:0 6px}
+.masthead .tagline em{display:block;font-size:.92rem;margin-top:2px}
+.btn-whisper{padding:10px 14px;letter-spacing:.14em;flex:0 0 auto}
+.nav-toggle{flex:0 0 auto}
+}
